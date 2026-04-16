@@ -1,0 +1,46 @@
+# Database
+src/data/*.db
+src/data/*.db-shm
+src/data/*.db-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Playwright
+playwright-report/
+test-results/
+
+# Env
+.env
+.env.local
+*.env
+
+# Naver API keys (절대 커밋 금지)
+secrets.py
+api_keys.py
